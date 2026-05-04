@@ -32,7 +32,7 @@
 
 ## Overview
 
-The **Hospital Management System (HMS)** is a Java Swing desktop application developed as a B.Tech CSE Capstone project at UPES (Batch 27, Semester IV). It provides a centralized system to manage all core hospital operations through a clean, role-based GUI.
+The **Hospital Management System (HMS)** is a Java Swing desktop application developed as a B.Tech CSE Capstone project at UPES (Batch 1, Semester IV). It provides a centralized system to manage all core hospital operations through a clean, role-based GUI.
 
 The database is hosted on **Railway cloud**, so the application works from any machine with Java installed — no local MySQL setup required.
 
